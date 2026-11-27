@@ -1,0 +1,14 @@
+pkgbase = yazi-agent-git
+	pkgdesc = Opinionated LLM agent that rewrites standards
+	pkgver = r1915.b755b56
+	pkgrel = 1
+	url = https://src.krea.to/kreato/yazi
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-only
+	makedepends = git
+	makedepends = go
+	source = yazi-agent-git::git+https://src.krea.to/kreato/yazi.git
+	sha256sums = SKIP
+
+pkgname = yazi-agent-git
