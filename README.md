@@ -1,6 +1,4 @@
-# yazi-agent-pkgbuild
-
-Arch Linux PKGBUILD for [Yazi](https://src.krea.to/kreato/yazi), Kreato's LLM agent (not the yazi file manager).
+Arch Linux PKGBUILD for [Yazi](https://src.krea.to/kreato/yazi), Kreato's LLM agent.
 
 ```bash
 git clone https://github.com/ErenEksen/yazi-agent-pkgbuild.git
