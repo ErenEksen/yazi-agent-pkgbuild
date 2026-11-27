@@ -1,7 +1,7 @@
 pkgbase = yazi-agent-git
 	pkgdesc = Opinionated LLM agent that rewrites standards
 	pkgver = r1915.b755b56
-	pkgrel = 1
+	pkgrel = 2
 	url = https://src.krea.to/kreato/yazi
 	arch = x86_64
 	arch = aarch64

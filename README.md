@@ -23,3 +23,7 @@ paru -S yazi-agent-git
 ```
 
 After that, `paru -Syu` updates the packages.
+
+## Differences from upstream
+
+So it can be installed next to the yazi file manager, this package renames the command to `yazi-agent` and keeps its files in `~/.config/yazi-agent` and `~/.local/state/yazi-agent` instead of `~/.config/yazi` and `~/.local/state/yazi`.
